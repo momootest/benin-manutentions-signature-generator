@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Editor / System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Gemini / IDE cache
+.gemini/
+.antigravity/
